@@ -114,7 +114,8 @@
     "time": "18:30",
     "home": "villarreal",
     "away": "realsociedad",
-    "comp": "LALIGA"
+    "comp": "LALIGA",
+    "score": "3-1"
   },
   {
     "date": "2026-12-08",
@@ -140,15 +141,15 @@
     "comp": "LALIGA"
   },
   {
-    "date": "2027-01-03",
-    "time": "TBD",
+    "date": "2027-01-02",
+    "time": "16:15",
     "home": "levante",
     "away": "valencia",
     "comp": "LALIGA"
   },
   {
     "date": "2027-01-03",
-    "time": "TBD",
+    "time": "14:00",
     "home": "villarreal",
     "away": "sevilla",
     "comp": "LALIGA"
