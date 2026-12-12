@@ -132,14 +132,16 @@
     "time": "14:00",
     "home": "levante",
     "away": "alaves",
-    "comp": "LALIGA"
+    "comp": "LALIGA",
+    "score": "3-3"
   },
   {
     "date": "2026-12-12",
     "time": "16:15",
     "home": "villarreal",
     "away": "rayovallecano",
-    "comp": "LALIGA"
+    "comp": "LALIGA",
+    "score": "2-0"
   },
   {
     "date": "2027-01-02",
