@@ -619,9 +619,9 @@
 </div>
 
 <script>
-const LOGOS = new Set(["huesca", "realzaragoza", "getafe", "athletic", "deportivocoruna", "racingsantander", "levante", "alaves", "malaga", "osasuna", "barcelona", "realsociedad", "realmadrid", "villarreal", "celta", "rayovallecano", "elche", "valencia", "betis", "sevilla", "espanyol", "atlmadrid", "sscnapoli", "manchesterunitedfc"]);
+const LOGOS = new Set(["huesca", "realzaragoza", "getafe", "athletic", "deportivocoruna", "racingsantander", "levante", "alaves", "malaga", "osasuna", "barcelona", "realsociedad", "realmadrid", "villarreal", "celta", "rayovallecano", "elche", "valencia", "betis", "sevilla", "espanyol", "atlmadrid", "sscnapoli", "manchesterunitedfc", "castellon"]);
 let FIXTURES = [];
-const TEAM_NAMES = {"levante": "Levante UD", "villarreal": "Villarreal CF", "betis": "Real Betis", "barcelona": "FC Barcelona", "athletic": "Athletic Club", "sevilla": "Sevilla FC", "atlmadrid": "Atl\u00e9tico Madrid", "elche": "Elche CF", "racingsantander": "Racing Santander", "alaves": "Deportivo Alav\u00e9s", "valencia": "Valencia CF", "espanyol": "RCD Espanyol", "realsociedad": "Real Sociedad", "malaga": "M\u00e1laga CF", "deportivocoruna": "RC Deportivo", "osasuna": "CA Osasuna", "rayovallecano": "Rayo Vallecano", "realmadrid": "Real Madrid", "getafe": "Getafe CF", "celta": "RC Celta"};
+const TEAM_NAMES = {"levante": "Levante UD", "villarreal": "Villarreal CF", "betis": "Real Betis", "barcelona": "FC Barcelona", "athletic": "Athletic Club", "sevilla": "Sevilla FC", "atlmadrid": "Atl\u00e9tico Madrid", "elche": "Elche CF", "racingsantander": "Racing Santander", "alaves": "Deportivo Alav\u00e9s", "valencia": "Valencia CF", "espanyol": "RCD Espanyol", "realsociedad": "Real Sociedad", "malaga": "M\u00e1laga CF", "deportivocoruna": "RC Deportivo", "osasuna": "CA Osasuna", "rayovallecano": "Rayo Vallecano", "realmadrid": "Real Madrid", "getafe": "Getafe CF", "celta": "RC Celta", "castellon": "CD Castell\u00f3n"};
 
 function logoSrc(fixture, side){
   const key = fixture[side];
@@ -654,7 +654,7 @@ function teamName(fixture, side){
     || TEAM_NAMES[fixture[side]] || fixture[side];
 }
 
-const COMP_NAMES = { LALIGA: 'LaLiga EA Sports', UCL: 'UEFA Champions League', PRIMERAFED: 'Primera Federación' };
+const COMP_NAMES = { LALIGA: 'LaLiga EA Sports', UCL: 'UEFA Champions League', PRIMERAFED: 'Primera Federación', COPA: 'Copa del Rey' };
 
 const MONTHS = [
   {y:2026,m:8,label:"Agosto 2026",short:"AGO"},
